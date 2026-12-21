@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-dotenv
+pydantic-settings
+langgraph
+langchain-aws
+langchain-core
+pinecone
+nemoguardrails
+httpx
+psycopg[binary,pool]
+langgraph-checkpoint-postgres
+glassflow-rius
