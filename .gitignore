@@ -1,2 +1,7 @@
 .venv
 .env
+project_structure.py
+test.py
+
+__pycache__
+.vscode
